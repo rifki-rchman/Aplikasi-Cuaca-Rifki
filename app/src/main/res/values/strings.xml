@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">BMKG Weather</string>
+    <string name="pilih_lokasi">Pilih Lokasi</string>
+    <string name="prakiraan_5_hari">Prakiraan 5 Hari</string>
+    <string name="cuaca_per_jam">Cuaca Per Jam</string>
+</resources>
